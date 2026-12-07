@@ -1,3 +1,85 @@
+# Quantum-Adaptive Warehouse Optimization
+
+**A Hybrid Quantum–Classical Approach to Warehouse Slotting & Inventory Optimization**
+
+**Use Case:** UC-040
+
+## 1. Problem Statement
+
+Warehouses handle numerous products with changing demand, storage requirements, and order patterns. Inefficient product placement can increase picking distance, handling time, congestion, and operational costs.
+
+The challenge is to determine **where each product should be stored and how picking can be optimized**, while considering multiple constraints simultaneously.
+
+## 2. How Quantum Computing Helps
+
+Warehouse slotting is a combinatorial optimization problem.
+
+Our approach models it as a **Quadratic Assignment Problem (QAP)** and transforms it into a **QUBO** formulation.
+
+Using **Qiskit and QAOA**, the proposed quantum-assisted optimizer explores candidate product-location assignments to minimize combined operational costs.
+
+A hybrid approach is used:
+- Classical computing handles data processing, demand and affinity analysis.
+- Quantum optimization addresses the combinatorial optimization model.
+- Classical evaluation checks the resulting configurations.
+
+## 3. Proposed Solution
+
+We propose a cost-aware, adaptive warehouse optimization system.
+
+**Workflow:**
+
+1. **Warehouse Data:** Collect orders, inventory, SKU details, demand, capacity and storage constraints.
+2. **Classical Processing:** Analyse demand, product affinity and warehouse requirements.
+3. **QAP → QUBO:** Formulate the product-to-location assignment problem.
+4. **Quantum Optimization:** Apply QAOA/Qiskit or a suitable hybrid solver to generate candidate configurations.
+5. **Optimized Plan:** Recommend product locations and picking sequences.
+6. **Cost-Aware Re-Slotting:** Compare expected picking benefits against inventory movement costs. Move products only when the expected benefit justifies the move.
+7. **Performance Evaluation:** Measure picking distance, time, storage utilization and re-slotting effort.
+
+## 4. Key Features
+
+- **Demand-aware:** Adapts to changing product demand.
+- **Affinity-aware:** Considers frequently co-ordered products.
+- **Constraint-aware:** Considers capacity, weight and storage requirements.
+- **Quantum-assisted:** Uses QAP/QUBO-based optimization.
+- **Cost-aware:** Avoids unnecessary inventory movements.
+- **Adaptive:** Supports repeated optimization using updated warehouse data.
+
+## 5. Technology Stack
+
+- Python
+- Qiskit
+- QAOA
+- Streamlit
+- Plotly
+- NetworkX
+
+## 6. Expected Impact
+
+- Reduced picking distance and handling effort.
+- Improved product placement.
+- Better warehouse space utilization.
+- Reduced unnecessary inventory movements.
+- Exploration of quantum optimization in logistics.
+
+Performance will be evaluated against classical optimization baselines.
+
+## 7. Future Scope
+
+- Real-time warehouse data integration.
+- Larger warehouse optimization problems.
+- Automated picking and multi-robot coordination.
+- Real quantum hardware benchmarking.
+- Multi-warehouse optimization.
+
+## Conclusion
+
+Our project explores how hybrid quantum–classical optimization can make warehouse slotting more adaptive, efficient and cost-aware.
+
+**DATA → OPTIMIZE → DECIDE → MEASURE → ADAPT**
+
+**Prototype Explanation**
 # Quantum Warehouse Slotting Optimizer: Before (ABC) vs After (QUBO)
 
 An interactive Streamlit application comparing classical **ABC Velocity Slotting** with **QUBO (Quadratic Unconstrained Binary Optimization)** on a **20 × 20 grid (400 storage slots)** with **100 SKUs**.
