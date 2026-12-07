@@ -79,8 +79,8 @@ Our project explores how hybrid quantum–classical optimization can make wareho
 
 **DATA → OPTIMIZE → DECIDE → MEASURE → ADAPT**
 
-**Prototype Explanation**
-# Quantum Warehouse Slotting Optimizer: Before (ABC) vs After (QUBO)
+#Prototype Explanation
+**Quantum Warehouse Slotting Optimizer: Before (ABC) vs After (QUBO)**
 
 An interactive Streamlit application comparing classical **ABC Velocity Slotting** with **QUBO (Quadratic Unconstrained Binary Optimization)** on a **20 × 20 grid (400 storage slots)** with **100 SKUs**.
 
