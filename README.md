@@ -112,7 +112,6 @@ An interactive Streamlit application comparing classical **ABC Velocity Slotting
 ---
 
 ## 🏃 Quick Start
-
 Run the app using Streamlit:
 ```bash
 streamlit run app.py
@@ -120,4 +119,8 @@ streamlit run app.py
 Or with explicit port:
 ```bash
 streamlit run app.py --server.port 8501
+```
+Or Direct Link:
+```bash
+https://warehouse-slotting-qubo-n8aeefrlxytthij5beld7c.streamlit.app/
 ```
